@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ShopLite | Online Store</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="container navbar">
+        <a href="#" class="logo">Shop<span>Lite.</span></a>
+
+        <nav>
+          <a href="#">Home</a>
+          <a href="#products">Products</a>
+          <a href="#">About</a>
+        </nav>
+
+        <div class="header-actions">
+          <button class="cart-btn" id="cart-btn">
+            🛒 Cart <span id="cart-count">0</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-content">
+        <div>
+          <p class="subtitle">WELCOME TO SHOPLITE</p>
+          <h1>Find Your Next<br />Favorite Product.</h1>
+          <p class="hero-description">
+            Discover quality products at amazing prices. Everything you need,
+            all in one place.
+          </p>
+          <a href="#products" class="primary-btn">Shop Now</a>
+        </div>
+
+        <div class="hero-image">
+          <img
+            src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=700"
+            alt="Featured product"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Products -->
+    <main class="container products-section" id="products">
+      <div class="section-heading">
+        <div>
+          <p class="subtitle">OUR COLLECTION</p>
+          <h2>Explore Products</h2>
+        </div>
+
+        <p id="products-count">Discover our collection</p>
+      </div>
+
+      <!-- Search and filters -->
+      <div class="filters">
+        <input
+          type="search"
+          id="search-input"
+          placeholder="Search products..."
+        />
+
+        <select id="category-filter">
+          <option value="">All Categories</option>
+        </select>
+
+        <select id="sort-filter">
+          <option value="">Sort By</option>
+          <option value="low-high">Price: Low to High</option>
+          <option value="high-low">Price: High to Low</option>
+        </select>
+      </div>
+
+      <!-- Products will be rendered here -->
+      <div class="products-grid" id="products-container">
+        <!-- Example product card (replace with JS rendering) -->
+        <article class="product-card">
+          <div class="product-image">
+            <img
+              src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500"
+              alt="Product"
+            />
+            <span class="product-badge">New</span>
+          </div>
+
+          <div class="product-info">
+            <p class="product-category">Shoes</p>
+            <h3>Running Shoes</h3>
+
+            <div class="product-bottom">
+              <span class="price">$89.99</span>
+              <button class="add-btn">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </main>
+
+    <!-- Cart Sidebar -->
+    <aside class="cart-sidebar" id="cart-sidebar">
+      <div class="cart-header">
+        <h2>Your Cart</h2>
+        <button id="close-cart">✕</button>
+      </div>
+
+      <div class="cart-items" id="cart-items">
+        <p class="empty-cart">Your cart is empty.</p>
+      </div>
+
+      <div class="cart-footer">
+        <div class="cart-total">
+          <span>Total:</span>
+          <strong id="cart-total">$0.00</strong>
+        </div>
+
+        <button class="checkout-btn" id="checkout-btn">
+          Proceed to Checkout
+        </button>
+      </div>
+    </aside>
+
+    <div class="overlay" id="overlay"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
